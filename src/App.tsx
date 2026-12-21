@@ -78,8 +78,8 @@ function App() {
           <div className="hero-image-wrap">
             <img
               className="hero-image"
-              src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1400&q=90"
-              alt="Sculptural gold jewellery arranged in warm natural light"
+              src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1400&q=85"
+              alt="Pearl necklace displayed in an open presentation box"
             />
             <div className="image-caption"><span>01 / 04</span><span>THE EVERYDAY HEIRLOOM EDIT</span></div>
             <div className="hero-seal"><span>MADE<br />TO MEAN<br />SOMETHING</span><i aria-hidden="true">✳</i></div>
