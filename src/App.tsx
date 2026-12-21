@@ -23,12 +23,26 @@ const pieces = [
     image:
       'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85',
   },
+  {
+    name: 'The Luminous Bracelet',
+    type: 'Bracelets',
+    detail: 'Gold-tone setting · delicate sparkle',
+    image:
+      'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85',
+  },
+  {
+    name: 'The Solis Hoops',
+    type: 'Earrings',
+    detail: 'Sculptural gold · everyday ease',
+    image:
+      'https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85',
+  },
 ]
 
 function App() {
   const [activeFilter, setActiveFilter] = useState('All pieces')
   const [menuOpen, setMenuOpen] = useState(false)
-  const filters = ['All pieces', 'Rings', 'Earrings', 'Necklaces']
+  const filters = ['All pieces', 'Rings', 'Earrings', 'Necklaces', 'Bracelets']
   const visiblePieces =
     activeFilter === 'All pieces'
       ? pieces
